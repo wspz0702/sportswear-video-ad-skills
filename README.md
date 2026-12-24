@@ -18,6 +18,11 @@ quality gates — the same way a small ad studio actually runs:
 | 05 | [`outfit-mood-05-video-prompt`](skills/outfit-mood-05-video-prompt/SKILL.md) | 出词：把核准分镜编译成视频模型中文提示词 |
 | 06 | [`outfit-mood-06-reviewer`](skills/outfit-mood-06-reviewer/SKILL.md) | 质检：独立只读双审、阻断/返修分级、机械 Diff 核验 |
 
+> Also available free on
+> [Agensi](https://www.agensi.io/skills/sportswear-video-ad-pipeline-15s-e-commerce-ad-planner)
+> as an 8-skill pack with an English entry skill that orchestrates the
+> seven roles in a single session and delivers in your language.
+
 ## How it works
 
 Production runs in three windows so context stays clean:
